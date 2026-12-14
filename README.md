@@ -34,7 +34,7 @@ DSH's native Google adapter (pi-ai + `@google/genai`) only populates a small sub
 
 ## 2. Requirements
 
-- DSH **>= 0.2.2-rc.1, < 0.3.0** (declared in `engines.dsh`; the plugin manager enforces this at install time).
+- DSH **>= 0.2.0, < 0.4.0** (declared in `engines.dsh`, verified on `0.2.2-rc.1` and `0.3.0-rc.1`; the plugin manager enforces this at install time).
 - DSH's native Google route (a `GOOGLE_API_KEY` credential) — the plugin only ever touches `generativelanguage.googleapis.com` requests made by that route.
 - The config panel needs the DSH web GUI. On a headless profile the injection still works; there is simply no panel to click.
 

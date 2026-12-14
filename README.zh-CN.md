@@ -34,7 +34,7 @@ DSH 的原生 Google 适配器（pi-ai + `@google/genai`）只构造 `model / co
 
 ## 2. 环境要求（Requirements）
 
-- DSH `>=0.2.2-rc.1 <0.3.0-0`（见 `package.json` 的 `engines.dsh`）。
+- DSH `>=0.2.0 <0.4.0`（见 `package.json` 的 `engines.dsh`，已在 `0.2.2-rc.1` 与 `0.3.0-rc.1` 验证通过）。
 - DSH 原生 `google` 路由（`GOOGLE_API_KEY` 凭据）：本插件只处理该路由发往 `generativelanguage.googleapis.com` 的请求。
 
 ## 3. 安装

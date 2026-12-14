@@ -14,8 +14,12 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-14
+
 ### Changed
 
+- Compatibility: widened `engines.dsh` in `package.json` to `>=0.2.0 <0.4.0` and verified compatibility with DeepSeek Harness `0.3.0-rc.1` (Cordis 4.2, React 19, `@google/genai` 3.6.1, Typert remote panel & `plugins.bundle.config` slot); bumped `FALLBACK_VERSION` and docs to `0.1.2`.
+- 兼容性：将 `package.json` 中的 `engines.dsh` 放宽至 `>=0.2.0 <0.4.0`，并完成对 DeepSeek Harness `0.3.0-rc.1`（Cordis 4.2、React 19、`@google/genai` 3.6.1、Typert 远程面板及 `plugins.bundle.config` 槽位）的兼容验证；同步更新兜底版本号与文档至 `0.1.2`。
 - Publish readiness: removed the `private: true` guard from `package.json`
   (npm release prep, no functional change) and added a GitHub Actions workflow
   (`.github/workflows/publish.yml`) that publishes to npm automatically when a

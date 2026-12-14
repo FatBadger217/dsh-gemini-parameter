@@ -2,4 +2,5 @@ node_modules/
 .config-backups/
 *.log
 Thumbs.db
-Desktop.inipackage-lock.json
+Desktop.ini
+package-lock.json

@@ -1,6 +1,6 @@
 {
   "name": "dsh-gemini-parameter",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Pass official Gemini API parameters (safetySettings, X-Server-Timeout, serviceTier, cachedContent, generationConfig...) through DSH's native Google route, with a config panel on the plugin's detail page. 为 DSH 的 Gemini 请求透传官方参数，插件详情页内提供配置面板。",
   "keywords": [
     "dsh",
@@ -12,7 +12,7 @@
     "parameter-passthrough"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+    "dsh": ">=0.2.0 <0.4.0"
   },
   "type": "module",
   "main": "lib/index.js",
